@@ -78,6 +78,19 @@ M.copyFilePathAndLineNumberRelative = function()
   print("Copied relative path with line number to clipboard: " .. value)
 end
 
+M.copyFileName = function()
+  local current_file = vim.fn.expand("%:t")
+  vim.fn.setreg("+", current_file)
+  print("Copied file name to clipboard: " .. current_file)
+end
+
+M.copyFileNameAndLineNumber = function()
+  local current_file = vim.fn.expand("%:t")
+  local value = format_path_with_line_range(current_file)
+  vim.fn.setreg("+", value)
+  print("Copied file name with line number to clipboard: " .. value)
+end
+
 M.copyFilePathAbsolute = function()
   local current_file = vim.fn.expand("%:p")
   vim.fn.setreg("+", current_file)

@@ -3,10 +3,13 @@ local utils = require("config.utils")
 
 wk.add{ "<leader>cr", group = "[R]elative", mode = { "n", "v" } }
 wk.add{ "<leader>ca", group = "[A]bsolute", mode = { "n", "v" } }
+wk.add{ "<leader>cl", group = "[L]ocal", mode = { "n", "v" } }
 wk.add{ "<leader>crf", utils.copyFilePathRelative,              desc = "Copy File Path (relative)", mode = { "n", "v" } }
 wk.add{ "<leader>crl", utils.copyFilePathAndLineNumberRelative, desc = "Copy File Path and Line Number (relative)", mode = { "n", "v" } }
 wk.add{ "<leader>caf", utils.copyFilePathAbsolute,              desc = "Copy File Path (absolute)", mode = { "n", "v" } }
 wk.add{ "<leader>cal", utils.copyFilePathAndLineNumberAbsolute, desc = "Copy File Path and Line Number (absolute)", mode = { "n", "v" } }
+wk.add{ "<leader>clf", utils.copyFileName,                      desc = "Copy File Name", mode = { "n", "v" } }
+wk.add{ "<leader>cll", utils.copyFileNameAndLineNumber,         desc = "Copy File Name and Line Number", mode = { "n", "v" } }
 wk.add{ "<leader>cg",  utils.copyFilePathAndLineNumberGit,      desc = "Copy Git File Path and Line Number", mode = { "n", "v" } }
 
 -- Toggle quickfix
